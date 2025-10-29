@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts
+*.pt
+*.pth
+runs/
+checkpoints/
+models/
+saved_models/
+
+# MNIST dataset (downloaded automatically)
+data/
+datasets/
+
+# Environment variables
+.env
+
+# IDE configs
+.vscode/
+.idea/
